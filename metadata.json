@@ -1,0 +1,7 @@
+{
+  "name": "EyeGuardian - Health & Luminance Monitor",
+  "description": "An application to monitor eye health by analyzing light levels (luminance) through the camera, providing radiation danger alerts and educational content.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
